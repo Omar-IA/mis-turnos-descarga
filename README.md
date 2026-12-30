@@ -1,6 +1,6 @@
 # Mis turnos para Android
 
-### [⬇ Descargar MisTurnos-1.9.apk](https://github.com/Omar-IA/mis-turnos-descarga/raw/main/MisTurnos-1.9.apk)
+### [⬇ Descargar MisTurnos-1.10.apk](https://github.com/Omar-IA/mis-turnos-descarga/raw/main/MisTurnos-1.10.apk)
 
 1. Abre el archivo descargado. Si el móvil lo pide, permite instalar aplicaciones de esta fuente.
 2. Abre **Mis turnos** y pulsa **Compartir con el departamento**.
